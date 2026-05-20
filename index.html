@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ky">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Резюме Конструктору</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-panel">
+        <h2>Личные данные</h2>
+        <div class="form-group">
+          <label>ФИО</label>
+          <input
+            type="text"
+            id="fullname"
+            placeholder="Фамилия Имя Отчество"
+            value="Назарматова Мухлиса Таалайбековна"
+          />
+
+          <label>Профессия</label>
+          <input
+            type="text"
+            id="title"
+            placeholder="Кесиби"
+            value="BACKEND-РАЗРАБОТЧИК"
+          />
+
+          <label>Адрес</label>
+          <input
+            type="text"
+            id="location"
+            placeholder="Адрес"
+            value="г. Бишкек, ул. Ленина, 100"
+          />
+
+          <label>Возраст</label>
+          <input type="text" id="age" placeholder="Возраст" value="19 лет" />
+
+          <label>Телефон</label>
+          <input
+            type="text"
+            id="phone"
+            placeholder="Телефон"
+            value="+996 700 000-000"
+          />
+
+          <label>Электронная почта</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Email"
+            value="nazarmatova.muhlisa@gmail.com"
+          />
+
+          <label>Telegram / Instagram</label>
+          <input
+            type="text"
+            id="social"
+            placeholder="Социалдык тармактар"
+            value="itsmelisa"
+          />
+
+          <label>Другие контактные данные</label>
+          <input
+            type="text"
+            id="othercontact"
+            placeholder="Башка байланыш"
+            value="тг: @lisa"
+          />
+        </div>
+
+        <h2>Навыки</h2>
+        <div class="form-group">
+          <textarea id="skills" rows="5" placeholder="Наипиште навыки">
+PHP версии 8 - Профессионалдык
+SQL MySQL, phpMyAdmin - Тажрыйбалуу
+YII2, Laravel5, Symfony2 - Тажрыйбалуу
+CakePHP, Curt - Тажрыйбалуу
+Nginx, NetCat - Тажрыйбалуу
+Apache HTTP Server - Базалык
+WordPress, Joomla, Bitrix - Тажрыйбалуу
+JavaScript, jQuery - Тажрыйбалуу
+HTML5, CSS3, Bootstrap - Тажрыйбалуу
+Git, CVS, SVN - Тажрыйбалуу</textarea
+          >
+        </div>
+
+        <h2>Качества</h2>
+        <div class="form-group">
+          <textarea id="qualities" rows="3" placeholder="Личные качества">
+Үйрөнчөктүк
+Инновациялуулук
+Жоопкерчиликтүүлүк
+Эмгекчилдик</textarea
+          >
+        </div>
+
+        <h2>Языки</h2>
+        <div class="form-group">
+          <textarea id="languages" rows="2" placeholder="Языки">
+Англисче - C1 (Өркүндөтүлгөн)</textarea
+          >
+        </div>
+
+        <h2>Опыт работы</h2>
+        <div id="experience-container">
+          <div class="exp-item">
+            <input
+              type="text"
+              class="exp-period"
+              placeholder="Период"
+              value="07.2025 — азыркы учур"
+            />
+            <input
+              type="text"
+              class="exp-company"
+              placeholder="Компания"
+              value="Веб-студия «Профит»"
+            />
+            <textarea class="exp-desc" rows="2" placeholder="Описание">
+Веб-сайттарды иштеп чыгуу, сервердик бөлүгүн куруу, маалымат базалары менен иштөө</textarea
+            >
+          </div>
+        </div>
+        <button type="button" id="add-experience">+ Опыт работы</button>
+
+        <h2>Образование</h2>
+        <div id="education-container">
+          <div class="edu-item">
+            <input
+              type="text"
+              class="edu-degree"
+              placeholder="Степень"
+              value="КГУ имени И.Арабаева, Колледж"
+            />
+            <input
+              type="text"
+              class="edu-desc"
+              placeholder="Специальность"
+              value="Программное обеспечение вычислительной техники и автоматизированных систем"
+            />
+          </div>
+          <div class="edu-item">
+            <input
+              type="text"
+              class="edu-degree"
+              placeholder="Степень"
+              value="КГУ имени И.Арабаева, Бакалавр"
+            />
+            <input
+              type="text"
+              class="edu-desc"
+              placeholder="Специальность"
+              value="Информатика жана эсептөө техникасы"
+            />
+          </div>
+          <div class="edu-item">
+            <input
+              type="text"
+              class="edu-degree"
+              placeholder="Степень"
+              value=" Окурмен IT-курсы"
+            />
+            <input
+              type="text"
+              class="edu-desc"
+              placeholder="Специальность"
+              value="Frontend-Разработчик"
+            />
+          </div>
+          <div class="edu-item">
+            <input
+              type="text"
+              class="edu-degree"
+              placeholder="Степень"
+              value="HTML-academy"
+            />
+            <input
+              type="text"
+              class="edu-desc"
+              placeholder="Специальность"
+              value="PHP фреймворктору"
+            />
+          </div>
+        </div>
+        <button type="button" id="add-education">+ Образование</button>
+
+        <h2>Рекомендации</h2>
+        <div class="form-group">
+          <textarea id="recommendations" rows="3" placeholder="Рекомендации">
+Назарматова Мухлиса Таалайбековна, ООО «Веб-разработка от А до Я»
+nazarmatova.muhlisa@gmail.com
++996 700 000 000</textarea
+          >
+        </div>
+
+        <h2>Хобби</h2>
+        <div class="form-group">
+          <textarea id="about" rows="4" placeholder="О себе">
+Хобби – чат-ботторду иштеп чыгуу. GoLive технологиясынын негизинде тилди иштетүү системаларына кызыгам. Нейрондук тармактарды изилдейм.
+Ар дайым веб-разработка менен кызыгам. Ар түрдүү долбоорлордо иштегим келет. Python менен чакан тажрыйбам бар. Жеңил атлетика менен машыгам. Илимий конференцияларга катышам.</textarea
+          >
+        </div>
+      </div>
+
+      <div class="preview-panel">
+        <div class="preview-header">
+          <h2>Резюме</h2>
+          <div class="buttons">
+            <button id="printBtn">Печать</button>
+            <button id="pdfBtn">PDF</button>
+          </div>
+        </div>
+        <div id="resume" class="resume-card"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

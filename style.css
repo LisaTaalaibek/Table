@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e6e9f0;
+    font-family: 'Times New Roman', Georgia, 'Segoe UI', serif;
+    padding: 30px 20px;
+    color: #000;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.form-panel {
+    flex: 1;
+    min-width: 320px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-panel h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0 12px 0;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.form-panel h2:first-child {
+    margin-top: 0;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 8px;
+    color: #333;
+}
+
+input,
+textarea {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    font-size: 13px;
+    border-radius: 2px;
+    width: 100%;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #2c3e66;
+}
+
+button {
+    background: #2c3e66;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    font-size: 12px;
+    cursor: pointer;
+    margin-top: 8px;
+    font-weight: 500;
+    border-radius: 2px;
+}
+
+button:hover {
+    background: #1a2a4a;
+}
+
+#add-experience,
+#add-education {
+    background: #5a6e8a;
+    margin-bottom: 10px;
+}
+
+.exp-item,
+.edu-item {
+    background: #f9f9f9;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-left: 3px solid #2c3e66;
+}
+
+.exp-item input,
+.exp-item textarea,
+.edu-item input {
+    margin-bottom: 8px;
+}
+
+.preview-panel {
+    flex: 1.2;
+    min-width: 380px;
+}
+
+.preview-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.preview-header h2 {
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.buttons button {
+    background: #1e2a3a;
+    font-size: 12px;
+    padding: 8px 20px;
+}
+
+.resume-card {
+    background: white;
+    padding: 35px 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+}
+
+.resume-name {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-align: center;
+    border-bottom: 3px double #000;
+    padding-bottom: 12px;
+    margin-bottom: 15px;
+    font-family: 'Times New Roman', serif;
+}
+
+.resume-title {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3a5f;
+}
+
+.top-info {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 12px 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+    font-size: 13px;
+}
+
+.contact-line {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 5px;
+}
+
+.section {
+    margin: 20px 0 12px 0;
+}
+
+.section-title {
+    font-weight: bold;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #000;
+    padding-bottom: 4px;
+    margin-bottom: 12px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.skill-item {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-bottom: 4px;
+}
+
+.two-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+}
+
+.col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.exp-entry,
+.edu-entry {
+    margin-bottom: 14px;
+}
+
+.exp-period {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.exp-company {
+    font-weight: 600;
+    font-size: 14px;
+    margin: 3px 0;
+}
+
+.exp-desc {
+    font-size: 12px;
+    color: #333;
+    margin-top: 3px;
+}
+
+.edu-degree {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.edu-desc {
+    font-size: 12px;
+    color: #555;
+}
+
+.qualities-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 5px;
+}
+
+.quality-tag {
+    font-size: 13px;
+    padding: 2px 0;
+}
+
+.recommend-text {
+    font-size: 12px;
+    line-height: 1.5;
+    margin-top: 5px;
+}
+
+.about-text {
+    font-size: 13px;
+    line-height: 1.5;
+    margin-top: 8px;
+}
+
+hr {
+    margin: 12px 0;
+    border-color: #eee;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+        margin: 0;
+    }
+
+    .form-panel,
+    .buttons,
+    .preview-header button {
+        display: none;
+    }
+
+    .preview-panel {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+
+    .resume-card {
+        box-shadow: none;
+        padding: 15px;
+        margin: 0;
+    }
+}
